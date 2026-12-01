@@ -24,7 +24,7 @@ Wide 模型训练权重（ONNX）：[下载 `wide_SIDD-CC_1x256x256.onnx`](model
 | 方法 | 设置 | PSNR ↑ (dB) | SSIM ↑ |
 |---|---|---:|---:|
 | Prompt-SID | raw-RGB, 2025.02 | 51.55 | 0.992 |
-| **Ours (Wide)** | **自监督** | **51.46** | **0.991** |
+| **Ours (Wide)** | **U-Net, 2026.12** | **51.46** | **0.991** |
 | Neighbor2Neighbor | RRGs, 2021.01 | 51.39 | 0.991 |
 | Blind2Unblind | U-Net, 2022.03 | 51.36 | 0.992 |
 | B2U | raw-RGB, 2025.02 | 51.36 | 0.992 |
