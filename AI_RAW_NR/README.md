@@ -42,30 +42,26 @@ Wide 模型训练权重（ONNX）：[下载 `wide_SIDD-CC_1x256x256.onnx`](model
 
 ## 效果对比
 
-### 自动采集图像
+#### Image 1
 
-#### cam0_still_000007_in
+![Image 1：左为处理前，右为降噪后](images/cam0_still_000007_in_orig-dn.jpg)
 
-![cam0 still 000007：左为处理前，右为降噪后](images/cam0_still_000007_in_orig-dn.jpg)
+#### Image 2
 
-#### IMG_0012
+![Image 2：左为处理前，右为降噪后](images/IMG_0012_orig-dn.jpg)
 
-![IMG 0012：左为处理前，右为降噪后](images/IMG_0012_orig-dn.jpg)
+#### Image 3
 
-#### IMG_0018
+![Image 3：左为处理前，右为降噪后](images/IMG_0018_orig-dn.jpg)
 
-![IMG 0018：左为处理前，右为降噪后](images/IMG_0018_orig-dn.jpg)
+#### Image 4
 
-#### IMG_0019
+![Image 4：左为处理前，右为降噪后](images/IMG_0019_orig-dn.jpg)
 
-![IMG 0019：左为处理前，右为降噪后](images/IMG_0019_orig-dn.jpg)
+#### Image 5
 
-### 实拍图像
+![Image 5：左为处理前，右为降噪后](images/grren55_long_f0_orig-dn.jpg)
 
-#### grren55_long_f0
+#### Image 6
 
-![grren55 long f0：左为处理前，右为降噪后](images/grren55_long_f0_orig-dn.jpg)
-
-#### low_low_long_f0
-
-![low low long f0：左为处理前，右为降噪后](images/low_low_long_f0_orig-dn.jpg)
+![Image 6：左为处理前，右为降噪后](images/low_low_long_f0_orig-dn.jpg)
