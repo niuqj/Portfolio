@@ -39,7 +39,7 @@ Wide 模型训练权重（ONNX）：[下载 `wide_SIDD-CC_1x256x256.onnx`](model
 
 数据来源：[SOTA2 · Image Denoising on SIDD (raw-RGB, val)](https://www.sota2.com/research/sota/image-denoising-on-sidd-raw-rgb-val)。表中 SSIM 由榜单百分比换算为小数；同名 Baseline 为榜单中的不同提交条目；Ours (Wide) 为自监督模型评测结果。榜单会持续更新，排名以链接页面当前状态为准。
 
-> 拍摄照度约为 **1–0.1 lux**。以下六张对比图均为 **Mini 模型** 的降噪结果；左右对比：左侧为处理前，右侧为模型降噪后；为便于观察细节，保留原始全分辨率。
+> 拍摄照度约为 **1–0.01 lux**。以下六张对比图均为 **Mini 模型** 的降噪结果；左右对比：左侧为处理前，右侧为模型降噪后；为便于观察细节，保留原始全分辨率。
 
 ## 效果对比
 
